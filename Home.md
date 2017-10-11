@@ -149,9 +149,6 @@ ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処�
   Visual Studio Community 2017ではビルドできますがVisual Studio 2013以前では文字コードを変換する必要があるようです。  
   
 ## <a name="seigen">制限される機能
-- モーションブレンドについて  
-  モーションブレンド再生を行うためには遷移前、遷移先のアニメーションの条件を満たす必要があります。  
-  必要な条件は[こちらを参照してください。](https://github.com/SpriteStudio/ssbpLib/issues/9)  
 
 ## <a name="download">ダウンロード
 Players フォルダの ssbpLib フォルダの中にソースファイルとヘッダファイルがあります。  
