@@ -28,7 +28,7 @@ ssbpファイルの読み込み部分、パーツステータスをもとに描�
 対応するssbpファイルのフォーマットバージョンは5です。  
 OPTPiX SpriteStudio 6 SDK v1.0.0に含まれるSs6Converterで動作確認をしています。  
 
-- 対応するSpriteStudio 0 のバージョン  
+- 対応するSpriteStudioのバージョン  
 対応するOPTPiX SpriteStudioのバージョンは6.0.0です。    
 
 ## （重要）SS5PlayerとSpriteStudioSDKの互換性について  
