@@ -34,8 +34,7 @@ OPTPiX SpriteStudio 6 SDK v1.1.0に含まれるSs6Converterで動作確認をし
 
 ## （重要）SS6PlayerとSpriteStudioSDKの互換性について  
 SpriteStudioSDKに付属されているSs6converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
-[フォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio6-
-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
+[フォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 SS6Playerの対応しているフォーマットバージョンを確認し、対応したSs6converterを使用してください。  
 フォーマットバージョンが異なる場合ssbpファイル読み込み時にエラーとなります。  
 プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合は動作している組み合わせを継続して使用する事を検討してください。  
