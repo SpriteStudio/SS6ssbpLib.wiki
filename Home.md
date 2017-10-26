@@ -15,6 +15,7 @@ ssbpLib自体はファイルの読み込み、描画の機能を持っていま�
 ssbpのバイナリデータからアニメーション情報を解析しゲーム側の描画へリクエストを行う部分を担当します。  
 
 ssbpファイルの読み込み部分、パーツステータスをもとに描画する部分を環境に合わせて作成していただくことで、プラットフォームに依存せずにOPTPiX SpriteStudio 6 で作成したアニメーションを表示させる事ができます。  
+※SpriteStudio 5で作成したデータは使用できません。SpriteStudio 6で保存を行って使用してください。  
 
 - 免責事項  
 本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、  
@@ -32,8 +33,8 @@ OPTPiX SpriteStudio 6 SDK v1.0.0に含まれるSs6Converterで動作確認をし
 - 対応するSpriteStudioのバージョン  
 対応するOPTPiX SpriteStudioのバージョンは6.0.0です。    
 
-## （重要）SS5PlayerとSpriteStudioSDKの互換性について  
-SpriteStudioSDKに付属されているSs5converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
+## （重要）SS6PlayerとSpriteStudioSDKの互換性について  
+SpriteStudioSDKに付属されているSs6converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
 [フォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio6-
 SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 SS6Playerの対応しているフォーマットバージョンを確認し、対応したSs6converterを使用してください。  
