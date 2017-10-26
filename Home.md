@@ -1,6 +1,6 @@
 ========================================================
 
-# SS6ssbpLib v1.0.0
+# SS6ssbpLib v1.1.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -27,8 +27,7 @@ ssbpファイルの読み込み部分、パーツステータスをもとに描�
 )を参照してください。  
 - 対応するSpriteStudio 6 SDKのバージョン  
 対応するssbpファイルのフォーマットバージョンは5です。  
-OPTPiX SpriteStudio 6 SDK v1.0.0に含まれるSs6Converterで動作確認をしています。  
-※SS6ssbpLib v1.0.0ではメッシュパーツには未対応となります。 メッシュパーツについては随時対応していきます。  
+OPTPiX SpriteStudio 6 SDK v1.1.0に含まれるSs6Converterで動作確認をしています。  
 
 - 対応するSpriteStudioのバージョン  
 対応するOPTPiX SpriteStudioのバージョンは6.0.0です。    
