@@ -66,13 +66,11 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
   ss::SSPlatformInit();
   //Y方向の設定とウィンドウサイズ設定を行います
   ss::SSSetPlusDirection(ss::PLUS_UP, WIDTH, HEIGHT);
-  //リソースマネージャの作成
-  resman = ss::ResourceManager::getInstance();
-
-  //リソースマネージャの作成
-  resman = ss::ResourceManager::getInstance();
   //プレイヤーを使用する前の初期化処理ここまで
 
+
+  //リソースマネージャの作成
+  resman = ss::ResourceManager::getInstance();
 
   //プレイヤーの作成
   ssplayer = ss::Player::create();
