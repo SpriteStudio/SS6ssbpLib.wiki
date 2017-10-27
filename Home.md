@@ -79,7 +79,7 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
   //それぞれのプラットフォームに合わせたパスへ変更してください。
   resman->addData("character_template_comipo\\character_template1.ssbp");
   //プレイヤーにリソースを割り当て
-  ssplayer->setData("character_template1");					// ssbpファイル名（拡張子不要）
+  ssplayer->setData("character_template1");			// ssbpファイル名（拡張子不要）
   //再生するモーションを設定
   ssplayer->play("character_template_3head/stance");		// アニメーション名を指定(ssae名/アニメーション名)
 
@@ -98,7 +98,7 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
 
   //メインループで呼び出してください。
   ssplayer->update(dt);					//プレイヤーの更新
-  ssplayer->draw();						//プレイヤーの描画
+  ssplayer->draw();					//プレイヤーの描画
 
 
   終了処理で resman、player を delete してください。
