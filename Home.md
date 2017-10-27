@@ -77,7 +77,7 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
 
   //アニメデータをリソースに追加
   //それぞれのプラットフォームに合わせたパスへ変更してください。
-  resman->addData("character_template_comipo\\character_template1.ssbp");
+  resman->addData("character_template_comipo/character_template1.ssbp");
   //プレイヤーにリソースを割り当て
   ssplayer->setData("character_template1");			// ssbpファイル名（拡張子不要）
   //再生するモーションを設定
