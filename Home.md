@@ -16,6 +16,8 @@ ssbpのバイナリデータからアニメーション情報を解析しゲー�
 
 ssbpファイルの読み込み部分、パーツステータスをもとに描画する部分を環境に合わせて作成していただくことで、プラットフォームに依存せずにOPTPiX SpriteStudio 6 で作成したアニメーションを表示させる事ができます。  
 ※SpriteStudio 5で作成したデータは使用できませんのでSpriteStudio 6で開き保存を行って使用してください。  
+[SpriteStudio 5用のssbpLibはこちらです。](https://github.com/SpriteStudio/ssbpLib/wiki)  
+
 
 - 免責事項  
 本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、  
