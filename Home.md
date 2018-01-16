@@ -1,6 +1,6 @@
 ========================================================
 
-# SS6ssbpLib v1.2.3
+# SS6ssbpLib v1.3.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
