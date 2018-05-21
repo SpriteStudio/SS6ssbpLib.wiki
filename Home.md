@@ -49,7 +49,7 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
 2. プロジェクトへファイルを追加します。  
   本リポジトリに含まれるSSPlayerフォルダ以下のファイルをプロジェクトへ追加します。
   SSPlayerフォルダに含まれるフォルダ構成のまま追加してください。  
-  ゲーム側で#include "SS5Player.h"を行うとプレイヤークラスを使用する事ができます。  
+  ゲーム側で#include "SS6Player.h"を行うとプレイヤークラスを使用する事ができます。  
 
 
 3. プログラム側へ組み込みます。  
@@ -104,13 +104,13 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
 
 
   終了処理で resman、player を delete してください。
-  //SS5Playerの削除
+  //SS6Playerの削除
   delete (ssplayer);
   delete (resman);
   ss::SSPlatformRelese( );
   ```
 
-  その他の再生、制御方法についてはサンプルプログラムや SS5Player.hのPlayer クラスのコメントをご覧ください。  
+  その他の再生、制御方法についてはサンプルプログラムや SS6Player.hのPlayer クラスのコメントをご覧ください。  
 
 ## <a name="reference">リファレンス
   再生、制御方法については [SS6Player.h](https://github.com/SpriteStudio/SS6ssbpLib/blob/master/Players/SSPlayer/SS6Player.h) のPlayer クラスのコメントをご覧ください。  
@@ -131,7 +131,7 @@ samples\OpenGL\basic
 フォルダにサンプルプログラムが含まれています。  
 
 ## <a name="platform">プラットフォーム対応  
-ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処理を作成する必要のある関数がまとめられています。  
+ssbpLibに含まれる、SS6PlayerPlatform.cpp　には環境に合わせて処理を作成する必要のある関数がまとめられています。  
 
 - sspjファイルの読み込み 
 - テクスチャの作成、解放 
