@@ -6,6 +6,10 @@
 
 ========================================================
 
+## お知らせ
+
+(2021/04/07) OPTPiX SpriteStudio 6 のアニメーションをC++言語環境で再生する場合、はじめに[SS6Player for CPP](https://github.com/SpriteStudio/SS6PlayerForCpp/wiki)をお試し下さい。  
+
 ## <a name="abut">概要
 OPTPiX SpriteStudio 6 で制作したアニメーションデータを再生するための汎用C++ライブラリです。  
 C++で作られたゲームやアプリに使用する事ができます。  
