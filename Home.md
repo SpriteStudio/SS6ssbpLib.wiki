@@ -169,31 +169,9 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudio/SS6ssbpLib/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
-<a href="https://github.com/SpriteStudio/SS6ssbpLib/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
-<a href="https://github.com/SpriteStudio/SS6ssbpLib/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
-<a href="https://github.com/SpriteStudio/SS6ssbpLib/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
-同じ内容の質問があった場合、何か追加情報がある場合はコメントに書いて下さい。  
-
-### 質問、不具合、要望を投稿する方法
-- **投稿前に必ずお読みください**  
-  - (重要)投稿した内容について  
-投稿した内容は全て一般に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
-  - 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
-アカウントをお持ちでない場合、[こちらのGitHubチュートリアル](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
-  - 別のプレイヤー、別のツールの質問は<a href="http://www.webtech.co.jp/help/ja/spritestudio/inquiries/" target="_blank">それぞれのページ</a>へ投稿してください。
-
-- 投稿する  
-Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し、Leave a comment に詳細を記入します。  
-[Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
-  - <a href="https://github.com/SpriteStudio/SS6ssbpLib/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
-![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
-
-- 再現データの添付が必要な場合  
-  - ウェブテクノロジの専用メールアドレス `github-spritestudio@webtech.co.jp` に添付して送付してください。  
- - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SS6ssbpLib]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
- - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
- - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
+ご質問、ご要望、不具合のご報告は [Issues](../issues) に投稿してください。  
+非公開でのお問い合わせを希望される場合は、[ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
+再現データなどの送付が必要な場合も、上記ヘルプセンター経由でファイルを送信してください。
 
 ### 旧バージョンのドキュメントについて
 [SpriteStudioArchiveをご参照ください。](https://github.com/SpriteStudioArchive)  
