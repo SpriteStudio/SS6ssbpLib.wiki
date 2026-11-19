@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> 後継の **SpriteStudio SDK** へ移行してください。
+>
+> <https://github.com/cri-middleware/SpriteStudio-SDK>
+>
+> アニメーションを計算し、描画をホスト側に任せる ssbpLib の役割は [`libssruntime`](https://github.com/cri-middleware/SpriteStudio-SDK/blob/HEAD/libs/ssruntime/README.ja.md) が引き継ぎます。C ABI で C / C++ から使えます。
+>
+> Player を作る手順は [SpriteStudio Player 移植ガイド](https://cri-middleware.github.io/SpriteStudio-SDK/ja/) を参照してください。アセットは `.ssbp` ではなく `.ssab` で、`.sspj` からの再変換が必要です。
+
 ========================================================
 
 # SS6ssbpLib v1.6.0
@@ -169,8 +178,7 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 
 ## <a name="inquiry">お問い合わせ
 
-ご質問、ご要望、不具合のご報告は [Issues](../issues) に投稿してください。  
-非公開でのお問い合わせを希望される場合は、[ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
+ご質問、ご要望、不具合のご報告は [ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
 再現データなどの送付が必要な場合も、上記ヘルプセンター経由でファイルを送信してください。
 
 ### 旧バージョンのドキュメントについて

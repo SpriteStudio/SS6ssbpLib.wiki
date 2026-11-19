@@ -1,3 +1,7 @@
+### 後継
+- [SpriteStudio SDK](https://github.com/cri-middleware/SpriteStudio-SDK)
+- [SpriteStudio Player 移植ガイド](https://cri-middleware.github.io/SpriteStudio-SDK/ja/)
+
 ### はじめに
 - [概要](https://github.com/SpriteStudio/SS6ssbpLib/wiki#abut)
 - [ライセンス](https://github.com/SpriteStudio/SS6ssbpLib/blob/master/LICENSE)
